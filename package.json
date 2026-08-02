@@ -1,0 +1,31 @@
+{
+  "name": "llm-json-repair",
+  "version": "1.0.0",
+  "description": "Fix broken JSON from LLM responses — markdown fences, trailing commas, single quotes, Python True/False/None, and truncated output",
+  "bin": {
+    "llm-json-repair": "./bin/llm-json-repair.js"
+  },
+  "main": "./lib/repair.js",
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT",
+  "keywords": [
+    "json",
+    "llm",
+    "repair",
+    "parse",
+    "chatgpt",
+    "claude",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diwaspoudell/llm-json-repair"
+  },
+  "author": "Diwas Poudel",
+  "files": [
+    "bin",
+    "lib"
+  ]
+}
